@@ -1,0 +1,17 @@
+# === Core (required) ===
+yfinance
+requests
+beautifulsoup4
+pandas
+python-dotenv
+psycopg2-binary
+APScheduler
+matplotlib
+jupyter
+ipykernel
+gTTS
+
+# === Optional (uncomment a line only if you use that feature) ===
+# scikit-learn    # ML bonus: logistic-regression signal
+# seaborn         # nicer-looking charts
+# SQLAlchemy      # only if you prefer pandas.to_sql over raw psycopg2

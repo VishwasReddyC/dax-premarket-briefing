@@ -1,0 +1,8 @@
+venv/
+airflow_venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+*.mp3
